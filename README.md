@@ -70,18 +70,18 @@ A **voice + text research assistant over academic PDFs** that runs on a **fully 
 
 ### 📊 GitHub stats
 
-<div align="center">
+<p align="center">
+  <img src="https://github-stats-extended.vercel.app/api?username=Aarav562&amp;show_icons=true&amp;theme=transparent&amp;hide_border=true&amp;title_color=58A6FF&amp;icon_color=58A6FF" height="165" alt="GitHub stats" />
+  <img src="https://github-stats-extended.vercel.app/api/top-langs/?username=Aarav562&amp;layout=compact&amp;theme=transparent&amp;hide_border=true&amp;title_color=58A6FF" height="165" alt="Top languages" />
+</p>
 
-<!-- Public instance below. If a card shows an error, run the workflow in .github/workflows/readme-cards.yml,
-     then swap the two <img> tags for:  <img src="./profile/stats.svg" height="165" />  <img src="./profile/top-langs.svg" height="165" /> -->
-<img src="https://github-readme-stats.vercel.app/api?username=Aarav562&show_icons=true&theme=transparent&hide_border=true&title_color=58A6FF&icon_color=58A6FF&cache_seconds=86400" height="165" alt="GitHub stats" />
-<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Aarav562&layout=compact&theme=transparent&hide_border=true&title_color=58A6FF&cache_seconds=86400" height="165" alt="Top languages" />
+<p align="center">
+  <img src="https://streak-stats.demolab.com?user=Aarav562&amp;background=00000000&amp;hide_border=true&amp;ring=58A6FF&amp;fire=58A6FF&amp;currStreakLabel=58A6FF&amp;currStreakNum=8B949E&amp;sideNums=8B949E&amp;sideLabels=8B949E&amp;dates=8B949E&amp;stroke=8B949E" alt="GitHub streak" />
+</p>
 
-<img src="https://streak-stats.demolab.com?user=Aarav562&background=00000000&hide_border=true&ring=58A6FF&fire=58A6FF&currStreakLabel=58A6FF&currStreakNum=8B949E&sideNums=8B949E&sideLabels=8B949E&dates=8B949E&stroke=8B949E" alt="GitHub streak" />
-
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=Aarav562&bg_color=00000000&color=8B949E&title_color=58A6FF&line=58A6FF&point=58A6FF&area=true&area_color=58A6FF&hide_border=true" width="100%" alt="Contribution graph" />
-
-</div>
+<p align="center">
+  <img src="https://github-readme-activity-graph.ashutosh-dwivedi0710.workers.dev/graph?username=Aarav562&amp;bg_color=00000000&amp;color=8B949E&amp;title_color=58A6FF&amp;line=58A6FF&amp;point=58A6FF&amp;area=true&amp;area_color=58A6FF&amp;hide_border=true" width="100%" alt="Contribution graph" />
+</p>
 
 ---
 
