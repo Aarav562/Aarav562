@@ -18,8 +18,8 @@
 
 I build **retrieval-augmented LLM systems**, then prove they work with gold evidence, ablations and significance tests.
 
-- 🎓 **B.Tech CSE (AI & ML)** at Vignan's University · 🏅 **COMPEX Scholar** (Govt. of India)
-- 💼 ML Data Annotator at **STREET**, building computer-vision training data
+- 🎓 Final-year **B.Tech CSE (AI & ML)** at Vignan's University · 🏅 **COMPEX Scholar** (Govt. of India)
+- 💼 Previously ML Data Annotator at **STREET**: labelled 50+ hours of football footage for computer-vision models
 - 🧩 **450+ DSA problems** solved · 🤖 Agentic AI Club member
 - 🎯 Open to **AI/ML internships** and collabs on RAG, agents & retrieval evaluation
 
@@ -27,14 +27,14 @@ I build **retrieval-augmented LLM systems**, then prove they work with gold evid
 
 ## 🚀 Projects
 
-### 🔬 [ARA · Academic Research Assistant](https://github.com/Aarav562/Academic-Voice-Research-Assistant) <sub>`building now`</sub>
+### 🔬 [ARA · Academic Research Assistant](https://github.com/Aarav562/Academic-Research-Assistant) <sub>`building now`</sub>
 
-Voice + text Q&A over academic PDFs. A LangGraph agent, hybrid BM25 + bge-m3 retrieval and cross-encoder reranking, with a file + page citation on every answer.
+Ask your papers a question by text or voice, and each citation opens the PDF at the highlighted lines. A LangGraph agent picks paper search, web search or a calculator. Paper search combines BM25 + bge-m3 with cross-encoder reranking. The model never writes a reference itself: it can only point to passages the search found.
 
 <p align="center">
   <img src="https://img.shields.io/badge/Recall%408-49%25%20%E2%86%92%2076%25-FE428E?style=for-the-badge&amp;labelColor=141321" alt="Recall@8: 49% to 76%" />
   <img src="https://img.shields.io/badge/Top--1%20hit-21%25%20%E2%86%92%2057%25-7F00FF?style=for-the-badge&amp;labelColor=141321" alt="Top-1 hit rate: 21% to 57%" />
-  <img src="https://img.shields.io/badge/Runs-100%25%20local-FF7B54?style=for-the-badge&amp;labelColor=141321&amp;logo=ollama&amp;logoColor=white" alt="Runs 100% locally" />
+  <img src="https://img.shields.io/badge/LLMs-local%20by%20default-FF7B54?style=for-the-badge&amp;labelColor=141321&amp;logo=ollama&amp;logoColor=white" alt="LLMs run locally by default" />
   <br />
   <sub>Evaluated on 80 questions over 8 arXiv papers</sub>
 </p>
@@ -43,14 +43,22 @@ Voice + text Q&A over academic PDFs. A LangGraph agent, hybrid BM25 + bge-m3 ret
 
 | Project | What it does | Highlight |
 |:--|:--|:--|
-| 💼 [**Placement Agent**](https://github.com/nabinkoirala452/Placement-Agent) <sub>team</sub> | Sorts placement emails, posts Telegram updates, answers questions over SQL | ![Natural language to SQL](https://img.shields.io/badge/Natural%20language%20%E2%86%92%20SQL-7F00FF?style=flat-square) |
+| 💬 [**Conversational RAG API**](https://github.com/Aarav562/Conversational-RAG-API) | Upload a document, ask follow-up questions with citations, and book an interview in the same chat | ![FastAPI, Qdrant and Redis](https://img.shields.io/badge/FastAPI%20%C2%B7%20Qdrant%20%C2%B7%20Redis-7F00FF?style=flat-square) |
+| 🎗️ [**Breast Cancer Progression**](https://github.com/Aarav562/Novartis-Breast-Cancer-Progression-Prediction) <sub>Kaggle</sub> | Ranks advanced breast cancer patients by risk of earlier progression, with Cox models, PCA and XGBoost | ![Best public score 0.71](https://img.shields.io/badge/Best%20public%20score-0.71-C826BE?style=flat-square) |
 | 🎓 [**Admission Chatbot**](https://github.com/nabinkoirala452/AI-Based-Admission-Assistance-Chatbot) <sub>team</sub> | RAG chatbot for admissions, eligibility & deadlines | ![489 Q&A across 9 departments](https://img.shields.io/badge/489%20Q%26A%20%C2%B7%209%20depts-FE428E?style=flat-square) |
 | 📰 [**Fake News Detection**](https://github.com/Aarav562/Fake-News-Detection-Comparative-Analysis-of-Classical-vs-Neural-NLP-Models) | Classical ML vs BiLSTM on LIAR & ISOT | ![SVM 99.5% F1 on ISOT](https://img.shields.io/badge/SVM%2099.5%25%20F1-FF7B54?style=flat-square) |
+
+### 🧪 Team research & competitions
+
+<sub>These repos are private for now.</sub>
+
+- **Thinking vs Noisy RAG:** does longer reasoning help Qwen3 when the retrieved documents are wrong? Answers are scored with an LLM judge that we checked against human-adjudicated labels (kappa 0.77).
+- **Name That LLM** <sub>Kaggle</sub>**:** which of 18 LLMs wrote this text? I ran the 2.8-trillion-parameter Kimi-K3 on two 16 GB GPUs by streaming its 3-bit weights from disk. Its hidden states lifted our TF-IDF-based classifier from 0.464 to 0.584 balanced accuracy on the leaderboard.
 
 ## 🛠️ Tech stack
 
 <p align="center">
-  <img src="https://skillicons.dev/icons?i=python,pytorch,tensorflow,sklearn,fastapi,react,mysql,sqlite,git&amp;theme=dark" alt="Python, PyTorch, TensorFlow, scikit-learn, FastAPI, React, MySQL, SQLite, Git" />
+  <img src="https://skillicons.dev/icons?i=python,ts,pytorch,tensorflow,sklearn,fastapi,react,postgres,mysql,redis,docker,githubactions,git&amp;theme=dark" alt="Python, TypeScript, PyTorch, TensorFlow, scikit-learn, FastAPI, React, PostgreSQL, MySQL, Redis, Docker, GitHub Actions, Git" />
 </p>
 
 <p align="center">
@@ -58,7 +66,9 @@ Voice + text Q&A over academic PDFs. A LangGraph agent, hybrid BM25 + bge-m3 ret
   <img src="https://img.shields.io/badge/LangChain-A313DF?style=for-the-badge&amp;logo=langchain&amp;logoColor=white" alt="LangChain" />
   <img src="https://img.shields.io/badge/Ollama-C826BE?style=for-the-badge&amp;logo=ollama&amp;logoColor=white" alt="Ollama" />
   <img src="https://img.shields.io/badge/Hugging%20Face-EC399E?style=for-the-badge&amp;logo=huggingface&amp;logoColor=white" alt="Hugging Face" />
+  <img src="https://img.shields.io/badge/vLLM-F54292?style=for-the-badge" alt="vLLM" />
   <img src="https://img.shields.io/badge/ChromaDB-FE4A86?style=for-the-badge" alt="ChromaDB" />
+  <img src="https://img.shields.io/badge/Qdrant-FE527E?style=for-the-badge" alt="Qdrant" />
   <img src="https://img.shields.io/badge/Groq-FE5A75?style=for-the-badge" alt="Groq" />
   <img src="https://img.shields.io/badge/Streamlit-FF6B65?style=for-the-badge&amp;logo=streamlit&amp;logoColor=white" alt="Streamlit" />
   <img src="https://img.shields.io/badge/Pydantic-FF7B54?style=for-the-badge&amp;logo=pydantic&amp;logoColor=white" alt="Pydantic" />
